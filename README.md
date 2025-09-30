@@ -22,7 +22,7 @@ project/
 
 ---
 
-## 🔁 CRISP-DM Workflow
+## CRISP-DM Workflow
 
 ### Business Understanding
 
